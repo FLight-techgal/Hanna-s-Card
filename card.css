@@ -1,0 +1,32 @@
+.card {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 50px auto;
+    width: 65%;
+    height: 65%;
+    max-width: 500px;
+    color: #250902;
+    background-color: #eff6e0;
+    border: none;
+    border-bottom: solid 6px #598392;
+    border-radius: 10px;
+    font-weight: bolder;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 40px auto;
+}
+
+.text {
+    padding: 20px;
+}
+p {
+    font-style: italic;
+    font-weight: bold;
+}
